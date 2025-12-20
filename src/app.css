@@ -150,22 +150,32 @@ body {
 }
 
 
-/* Nav pills – more like cabinet buttons */
+
+
 .app-header-inner {
-  /* Stack on mobile, row on >= sm */
-  @apply mx-auto flex max-w-6xl flex-col items-start gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between;
+  /* Always a single row */
+  @apply mx-auto flex max-w-6xl flex-row items-center justify-between px-3 py-3 sm:px-4;
 }
 
 .app-nav {
-  /* Allow wrapping on mobile so it never overflows */
-  @apply flex w-full flex-wrap items-center gap-2 text-sm sm:w-auto sm:flex-nowrap;
+  /* Never wrap */
+  @apply flex flex-nowrap items-center gap-1 sm:gap-2;
+}
+
+/* If it gets *really* tight on tiny screens, allow horizontal scroll instead of wrapping */
+.app-nav {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.app-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .app-nav-link {
-  /* Slightly bigger tap target on mobile */
-  @apply px-3 py-2 text-[0.65rem] font-semibold sm:py-1.5;
+  /* Smaller + tighter on mobile, normal on desktop */
+  @apply px-2 py-1.5 text-[0.58rem] sm:px-3 sm:py-1.5 sm:text-[0.65rem] font-semibold;
   font-family: "Press Start 2P", system-ui, sans-serif;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   border-radius: 999px;
   border: 1px solid transparent;
@@ -173,6 +183,14 @@ body {
   transition: background-color 120ms, color 120ms, border-color 120ms,
     transform 120ms, box-shadow 120ms;
 }
+
+/* Optional: slightly reduce logo label size on very small screens */
+@media (max-width: 420px) {
+  .app-logo-label {
+    font-size: 0.62rem;
+  }
+}
+
 
 
 .app-nav-link:hover {
@@ -938,4 +956,18 @@ body {
   .app-logo-label {
     display: none;
   }
+}
+
+
+.app-pwa-banner-slot {
+  /* keeps banner aligned with your max width rhythm */
+  @apply w-full;
+}
+
+/* Optional: if your banner uses position: sticky; top: 0;
+   and your header is also sticky later, you may want to ensure
+   header sits below it visually (z-index layering). */
+.app-header {
+  position: relative;
+  z-index: 40;
 }
