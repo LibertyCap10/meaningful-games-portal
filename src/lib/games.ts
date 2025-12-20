@@ -19,9 +19,9 @@ export const games: GameMeta[] = [
     description:
       "Dodge, weave, and lean into the chaos. Powerups, multipliers, and a score attack loop designed to get you into a meaningful flow state.",
     thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/geometrica.png?raw=true",
-    playUrl: "https://geometrica.meaningful.games",
-    embedUrl: "https://geometrica.meaningful.games",
-    tech: ["React", "Pixi.js", "Vite"],
+    playUrl: "https://geometrica-six.vercel.app",
+    embedUrl: "https://geometrica-six.vercel.app",
+    tech: ["Sveltekit", "Vite"],
     status: "live"
   },
   {
@@ -31,8 +31,9 @@ export const games: GameMeta[] = [
     description:
       "Investigate telemetry, artifacts, and evals to decide whether to ship or scrap. A narrative sandbox about responsible AI engineering.",
     thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/ai-lab.png?raw=true",
-    playUrl: "https://ai-lab.meaningful.games",
-    tech: ["Next.js", "FastAPI"],
+    playUrl: "https://ai-lab-game.vercel.app",
+    playUrl: "https://ai-lab-game.vercel.app",
+    tech: ["React", "Pixi.js", "Next.js", "Python"],
     status: "coming-soon"
   }
 ];
