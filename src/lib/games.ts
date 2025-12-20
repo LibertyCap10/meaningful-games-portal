@@ -18,7 +18,7 @@ export const games: GameMeta[] = [
     tagline: "A twin-stick, neon bullet hell about flow and focus.",
     description:
       "Dodge, weave, and lean into the chaos. Powerups, multipliers, and a score attack loop designed to get you into a meaningful flow state.",
-    thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/geometrica.png?raw=true"",
+    thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/geometrica.png?raw=true",
     playUrl: "https://geometrica.meaningful.games",
     embedUrl: "https://geometrica.meaningful.games",
     tech: ["React", "Pixi.js", "Vite"],
