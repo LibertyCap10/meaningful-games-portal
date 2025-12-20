@@ -97,9 +97,6 @@ body {
   box-shadow: 0 3px 0 rgba(15, 23, 42, 0.9);
 }
 
-.app-header-inner {
-  @apply mx-auto flex max-w-6xl items-center justify-between px-4 py-3;
-}
 
 /* Logo cluster */
 .app-logo-link {
@@ -154,12 +151,19 @@ body {
 
 
 /* Nav pills – more like cabinet buttons */
+.app-header-inner {
+  /* Stack on mobile, row on >= sm */
+  @apply mx-auto flex max-w-6xl flex-col items-start gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between;
+}
+
 .app-nav {
-  @apply flex items-center gap-2 text-sm;
+  /* Allow wrapping on mobile so it never overflows */
+  @apply flex w-full flex-wrap items-center gap-2 text-sm sm:w-auto sm:flex-nowrap;
 }
 
 .app-nav-link {
-  @apply px-3 py-1.5 text-[0.65rem] font-semibold;
+  /* Slightly bigger tap target on mobile */
+  @apply px-3 py-2 text-[0.65rem] font-semibold sm:py-1.5;
   font-family: "Press Start 2P", system-ui, sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -169,6 +173,7 @@ body {
   transition: background-color 120ms, color 120ms, border-color 120ms,
     transform 120ms, box-shadow 120ms;
 }
+
 
 .app-nav-link:hover {
   background-color: rgba(15, 23, 42, 0.9);
@@ -861,4 +866,68 @@ body {
 .games-meta-row {
   @apply mt-auto flex flex-wrap gap-2 pt-1 text-[0.65rem];
   color: var(--fg-subtle);
+}
+
+
+/* =========================
+   MOBILE SPACING TUNING
+   ========================= */
+@media (max-width: 640px) {
+  /* Cabinet frame spacing */
+  .app-main-wrap {
+    padding-top: 1rem;
+    padding-bottom: 1.4rem;
+    gap: 1rem;
+  }
+
+  .app-main {
+    padding: 0.4rem;
+  }
+
+  .home-root {
+    padding: 1.1rem 1rem 1.2rem;
+  }
+
+  /* Hero: remove tall minimums + reduce padding */
+  .home-hero {
+    min-height: auto;
+    gap: 1rem;
+  }
+
+  .marquee-card {
+    min-height: auto;
+    padding: 1.25rem;
+  }
+
+  .marquee-title {
+    font-size: 0.82rem;
+    letter-spacing: 0.14em;
+    line-height: 1.75;
+  }
+
+  .marquee-subtitle {
+    font-size: 0.9rem;
+  }
+
+  /* Buttons: better mobile flow */
+  .marquee-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .marquee-actions a {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Featured card thumb a bit shorter */
+  .library-thumb {
+    height: 8.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .app-logo-label {
+    display: none;
+  }
 }
