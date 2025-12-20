@@ -657,7 +657,7 @@ body {
 }
 
 .about-card {
-  @apply max-w-3xl mx-auto space-y-4 rounded-md border p-6 sm:p-8;
+  @apply max-w-3xl mx-auto space-y-4 rounded-md border p-4 sm:p-8;
   background-color: var(--bg-panel-soft);
   border-color: var(--border-soft);
   color: var(--fg-muted);
@@ -665,16 +665,24 @@ body {
 }
 
 .about-title {
-  @apply mb-2 text-2xl font-semibold tracking-tight;
+  /* Smaller on mobile, bigger on desktop */
+  @apply mb-2 text-lg sm:text-2xl font-semibold tracking-tight;
   font-family: "Press Start 2P", system-ui, sans-serif;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+
+  /* Helps the pixel font wrap nicely on narrow screens */
+  line-height: 1.5;
+  word-break: break-word;
 }
 
 .about-body {
-  @apply text-sm;
+  /* Slightly larger body text + better line height on mobile */
+  @apply text-[0.95rem] sm:text-sm;
   color: var(--fg-muted);
+  line-height: 1.85;
 }
+
 
 .about-footnote {
   @apply pt-2 text-xs;
