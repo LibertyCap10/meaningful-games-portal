@@ -107,11 +107,20 @@ body {
 }
 
 .app-logo-mark {
-  @apply flex h-10 w-10 items-center justify-center rounded-md border;
-  border-color: rgba(56, 189, 248, 0.85);
-  background: radial-gradient(circle at 30% 15%, #22d3ee, #020617 65%);
-  box-shadow: var(--shadow-cyan-soft);
+  display: flex;
+  height: 32px;  /* adjust to taste */
+  width: 32px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
 }
+
+
+
+
 
 .app-logo-mark-text {
   font-family: "Press Start 2P", system-ui, sans-serif;
@@ -135,6 +144,14 @@ body {
   font-size: 0.75rem;
   letter-spacing: 0.16em;
 }
+
+.app-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
 
 /* Nav pills – more like cabinet buttons */
 .app-nav {

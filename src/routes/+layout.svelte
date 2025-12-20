@@ -22,9 +22,23 @@
     <header class="app-header">
       <div class="app-header-inner">
         <a href="/" class="app-logo-link">
-          <div class="app-logo-mark">
-            <span class="app-logo-mark-text">M</span>
-          </div>
+<div class="app-logo-mark">
+<svg width="1024" height="1024" viewBox="-30 0 260 200"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <g fill="none" stroke="#D4AF37" stroke-width="4">
+    <circle cx="100" cy="100" r="60" />
+    <circle cx="40" cy="100" r="60" />
+    <circle cx="160" cy="100" r="60" />
+    <circle cx="70" cy="48.04" r="60" />
+    <circle cx="130" cy="48.04" r="60" />
+    <circle cx="70" cy="151.96" r="60" />
+    <circle cx="130" cy="151.96" r="60" />
+  </g>
+</svg>
+</div>
+
+
           <div class="app-logo-text">
             <span class="app-logo-label">meaningful</span>
             <span class="app-logo-main">.games</span>
