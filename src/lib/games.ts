@@ -32,7 +32,7 @@ export const games: GameMeta[] = [
       "Investigate telemetry, artifacts, and evals to decide whether to ship or scrap. A narrative sandbox about responsible AI engineering.",
     thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/ai-lab.png?raw=true",
     playUrl: "https://ai-lab-game.vercel.app",
-    playUrl: "https://ai-lab-game.vercel.app",
+    embedUrl: "https://ai-lab-game.vercel.app",
     tech: ["React", "Pixi.js", "Next.js", "Python"],
     status: "coming-soon"
   }
