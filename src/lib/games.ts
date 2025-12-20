@@ -18,7 +18,7 @@ export const games: GameMeta[] = [
     tagline: "A twin-stick, neon bullet hell about flow and focus.",
     description:
       "Dodge, weave, and lean into the chaos. Powerups, multipliers, and a score attack loop designed to get you into a meaningful flow state.",
-    thumbnail: "/src/lib/assets/geometrica.png",
+    thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/geometrica.png?raw=true"",
     playUrl: "https://geometrica.meaningful.games",
     embedUrl: "https://geometrica.meaningful.games",
     tech: ["React", "Pixi.js", "Vite"],
@@ -30,7 +30,7 @@ export const games: GameMeta[] = [
     tagline: "Ship safe AI agents under pressure.",
     description:
       "Investigate telemetry, artifacts, and evals to decide whether to ship or scrap. A narrative sandbox about responsible AI engineering.",
-    thumbnail: "/src/lib/assets/ai-lab.png",
+    thumbnail: "https://github.com/LibertyCap10/meaningful-games-portal/blob/master/src/lib/assets/ai-lab.png?raw=true",
     playUrl: "https://ai-lab.meaningful.games",
     tech: ["Next.js", "FastAPI"],
     status: "coming-soon"
