@@ -3,6 +3,18 @@
   import { page } from "$app/stores";
   import PwaInstallBanner from "$lib/components/PwaInstallBanner.svelte";
 
+    import { onMount } from "svelte";
+
+  onMount(async () => {
+    if ("serviceWorker" in navigator) {
+      try {
+        await navigator.serviceWorker.register("/service-worker.js");
+      } catch (err) {
+        console.warn("SW registration failed", err);
+      }
+    }
+  });
+
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/games", label: "Cabinet" },
